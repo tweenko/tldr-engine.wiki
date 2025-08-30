@@ -1,4 +1,3 @@
-## How does it work?
 The Cutscene system is probably the thing that's used the most in the Engine, aside from Structs and Constructors. It's used in things like Acts in Encounters, Spells in Encounters, etc. Even if not confined to that, it's one of the main things you'd use to make story beats or character movements in the engine. Cutscenes can also be used even if no characters are present, for examples in menus or whatever. It's just generally useful to know.
 
 The cutscene system is pretty much a queue you can add actions to. The object that executes the said actions is `o_cutscene_inst`, which is very, very simple in its insides. It just has a pause timer that only allows the next action to be performed while pause is equal to exactly zero.
