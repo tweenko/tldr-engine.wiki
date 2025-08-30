@@ -1,0 +1,10 @@
+# Welcome to the tlDR Engine!
+What I'd recommend you to do to start understanding the Engine is to just launch it. Sounds simple and kind of weird but it is true - at least for me, it's the best way to get familliar with anything. When you launch the Engine you will be put into the main room, and you are pretty much free to explore from there. Once you've run it and ran through all rooms, you should be familliar with the capabilites of the Engine.
+
+To feel comfortable with the Engine you must be familliar with these things:
+1. The Cutscene System
+2. Structs & Constructors
+3. Object Parents & Children
+4. Console Object
+
+Everything else should be pretty straightforward, contrary to what you might believe. To continue, I'd recommend you to press on these things to check out how to actually use them.
