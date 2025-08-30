@@ -4,9 +4,9 @@ What I'd recommend you to do to start understanding the Engine is to just launch
 One important thing, too: if you have any questions, I would recommend you to check out JSDocs for a function if you have questions about it. I tried to add descriptive commentary for all of them as much as I can!
 
 To feel comfortable with the Engine you must be familliar with these things:
-1. The Cutscene System
-2. Structs & Constructors
-3. Object Parents & Children
+1. [The Cutscene System](https://github.com/tweenko/tldr-engine/wiki/The-Cutscene-System)
+2. [Structs & Constructors](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)
+3. [Object Parents & Children](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Parent_Objects.htm)
 4. Console Object
 
 Everything else should be pretty straightforward, contrary to what you might believe. To continue, I'd recommend you to press on these things to check out how to actually use them.
