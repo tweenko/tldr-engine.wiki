@@ -1,4 +1,3 @@
-# Welcome to the tlDR Engine!
 What I'd recommend you to do to start understanding the Engine is to just launch it. Sounds simple and kind of weird but it is true - at least for me, it's the best way to get familliar with anything. When you launch the Engine you will be put into the main room, and you are pretty much free to explore from there. Once you've run it and ran through all rooms, you should be familliar with the capabilites of the Engine.
 
 One important thing, too: if you have any questions, I would recommend you to check out JSDocs for a function if you have questions about it. I tried to add descriptive commentary for all of them as much as I can!
