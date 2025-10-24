@@ -22,8 +22,3 @@ Generally, I think it's best if you stick to what is already shown in examples i
 | sguy   | stands for which enemy uses this bullet |
 | note   | stands for which exact bullet this is in the established enemy's turn |
 
-While naming things is important, it's not the only thing to worry about. Something that is also quite important is LEAVING @Engine ALONE. If you absolutely need to change the source code and just actually fully change everything, be my guest and branch off, however, if it isn't a necessity, I strongly advise you to not change things inside @Engine.
-
-Because the engine is still in development, it may recieve more updates in the future, and some of them may be substancial, which is something you would want to pull. It is likely that updates will change objects and scripts inside @Engine that you would want to touch, so be wary of what you adjust and how you'd want to adjust it without really changing the source code. 
-
-We may find a workaround if somebody suggests something good in the future, but as of right now I cannot think of a good solution for this.
